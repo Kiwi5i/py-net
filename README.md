@@ -70,7 +70,7 @@ python3 examples/run_plant.py plc2-eth0 10:d6:57:94:6e:8a 10:d6:57:94:6f:d1
 (Os MACs usados nos exemplos são os mesmos do inventário do manual da
 bancada real, seção 5 — troque pelos MACs reais dos seus hosts mininet.)
 
-## Limitações conhecidas (documentar no relatório de IC)
+## Limitações conhecidas
 
 - **Jitter**: Python/CPython não garante determinismo de tempo real. O
   `cyclic_timer.py` mede e reporta jitter (`ppm.jitter_summary`), mas
